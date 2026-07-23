@@ -1,0 +1,32 @@
+{
+  "name": "unity-cli-agent",
+  "version": "0.1.0",
+  "description": "Build, inspect, test, and automate Unity projects with structured Unity CLI and Live Editor MCP tools.",
+  "author": {
+    "name": "Unity CLI Agent contributors",
+    "url": "https://github.com/Gabriel0110/unity-cli-agent"
+  },
+  "homepage": "https://github.com/Gabriel0110/unity-cli-agent#readme",
+  "repository": "https://github.com/Gabriel0110/unity-cli-agent",
+  "license": "MIT",
+  "keywords": ["unity", "unity-cli", "game-development", "mcp", "automation", "csharp"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Unity CLI Agent",
+    "shortDescription": "Build and control Unity with agent-ready CLI tools",
+    "longDescription": "Give coding agents structured access to Unity CLI installation, project, build, test, and diagnostic workflows plus Unity's native Pipeline MCP for live Editor commands and C# evaluation.",
+    "developerName": "Unity CLI Agent contributors",
+    "category": "Developer Tools",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "defaultPrompt": [
+      "Build and verify this Unity project with the Unity CLI.",
+      "Inspect the running Unity scene and fix the reported bug.",
+      "Run Unity tests, diagnose failures, and verify the fix."
+    ],
+    "brandColor": "#222C37",
+    "websiteURL": "https://github.com/Gabriel0110/unity-cli-agent",
+    "composerIcon": "./assets/unity-cli-agent.svg",
+    "logo": "./assets/unity-cli-agent.svg"
+  },
+  "mcpServers": "./.mcp.json"
+}

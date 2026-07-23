@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "unity-cli-system": {
+      "command": "node",
+      "args": ["./dist/server.mjs"],
+      "cwd": ".",
+      "env_vars": ["UNITY_CLI_PATH", "UNITY_PROJECT_PATH", "UNITY_MCP_MAX_OUTPUT_BYTES"],
+      "tool_timeout_sec": 28800
+    },
+    "unity-live-editor": {
+      "command": "node",
+      "args": ["./scripts/native-unity-mcp.mjs"],
+      "cwd": ".",
+      "env_vars": ["UNITY_CLI_PATH", "UNITY_PROJECT_PATH"],
+      "tool_timeout_sec": 3600
+    }
+  }
+}

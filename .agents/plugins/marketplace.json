@@ -1,0 +1,20 @@
+{
+  "name": "unity-cli-agent",
+  "interface": {
+    "displayName": "Unity CLI Agent"
+  },
+  "plugins": [
+    {
+      "name": "unity-cli-agent",
+      "source": {
+        "source": "local",
+        "path": "./plugins/unity-cli-agent"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

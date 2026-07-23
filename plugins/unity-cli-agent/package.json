@@ -1,0 +1,52 @@
+{
+  "name": "unity-cli-agent-mcp",
+  "version": "0.1.0",
+  "description": "Structured MCP tools for Unity CLI system automation and Live Editor workflows.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gabriel0110/unity-cli-agent.git",
+    "directory": "plugins/unity-cli-agent"
+  },
+  "homepage": "https://github.com/Gabriel0110/unity-cli-agent#readme",
+  "bugs": {
+    "url": "https://github.com/Gabriel0110/unity-cli-agent/issues"
+  },
+  "type": "module",
+  "bin": {
+    "unity-cli-mcp": "dist/server.mjs"
+  },
+  "files": [
+    ".codex-plugin",
+    ".mcp.json",
+    "assets",
+    "dist",
+    "scripts/native-unity-mcp.mjs",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --platform=node --format=esm --target=node20 --outfile=dist/server.mjs --banner:js=\"#!/usr/bin/env node\"",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test test/*.test.ts",
+    "check": "npm run typecheck && npm test && npm run build",
+    "start": "node dist/server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.29.0",
+    "zod": "4.1.12"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.0",
+    "esbuild": "^0.25.10",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "@hono/node-server": "2.0.10"
+  },
+  "license": "MIT"
+}

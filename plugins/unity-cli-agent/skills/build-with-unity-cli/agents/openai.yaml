@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build with Unity CLI"
+  short_description: "Build, test, and automate Unity projects"
+  default_prompt: "Use $build-with-unity-cli to build and verify this Unity project with the Unity CLI."
