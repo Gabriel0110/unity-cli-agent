@@ -43,7 +43,7 @@
     "@types/node": "^22.18.0",
     "esbuild": "^0.25.10",
     "tsx": "^4.20.6",
-    "typescript": "^5.9.3"
+    "typescript": "^7.0.2"
   },
   "overrides": {
     "@hono/node-server": "2.0.10"
