@@ -42,7 +42,7 @@
   "devDependencies": {
     "@types/node": "^22.18.0",
     "esbuild": "^0.25.10",
-    "tsx": "^4.20.6",
+    "tsx": "^4.23.5",
     "typescript": "^5.9.3"
   },
   "overrides": {
